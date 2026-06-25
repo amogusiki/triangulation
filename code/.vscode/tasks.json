@@ -1,0 +1,39 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build All",
+            "type": "shell",
+            "command": "C:\\Users\\drysf\\gcc\\bin\\g++.exe",
+            "args": [
+                "${workspaceFolder}/main.cpp",
+                "${workspaceFolder}/sensors.cpp",
+                "${workspaceFolder}/directcalc.cpp",
+                "${workspaceFolder}/prob.cpp",
+                "-o",
+                "${workspaceFolder}/p.exe",
+                "-std=c++17",
+                "-g"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "detail": "Compile all cpp files"
+        },
+        {
+            "label": "Run All",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "${workspaceFolder}\\p.exe && py ${workspaceFolder}\\graph.py"
+            ],
+            "dependsOn": "Build All",
+            "problemMatcher": []
+        }
+    ]
+}

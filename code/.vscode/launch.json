@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug project",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/p.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/Users/drysf/gcc/bin/gdb.exe",
+            "preLaunchTask": "Build All"
+        }
+    ]
+}
